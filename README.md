@@ -12,7 +12,7 @@ Team web platform for accessible route planning and community reporting of urban
 ### [Particle Lab](https://github.com/EstebanColautti/ParticleLab)
 Spanish-language web simulator for ideal gases (PV = nRT) in vanilla JavaScript, with guided practices, challenges, and CSV export.
 
-### [Rutas Tijuana](https://github.com/EstebanColautti/RutasTijuana)
+### [BusBus](https://github.com/EstebanColautti/BusBus)
 SwiftUI prototype for exploring public transit routes and stops in Tijuana.
 
 ### [RPC Squid Game](https://github.com/EstebanColautti/RPC-Squid-Game)
