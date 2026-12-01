@@ -9,6 +9,9 @@ I work on university and team projects involving backend development, systems pr
 ### [Streets-H (HackFox 2026)](https://github.com/AngelRamirez31/HackFox2026)
 Team web platform for accessible route planning and community reporting of urban barriers, built with React and ASP.NET Core.
 
+### [Particle Lab](https://github.com/EstebanColautti/ParticleLab)
+Spanish-language web simulator for ideal gases (PV = nRT) in vanilla JavaScript, with guided practices, challenges, and CSV export.
+
 ### [Rutas Tijuana](https://github.com/EstebanColautti/RutasTijuana)
 SwiftUI prototype for exploring public transit routes and stops in Tijuana.
 
