@@ -18,6 +18,9 @@ SwiftUI prototype for exploring public transit routes and stops in Tijuana.
 ### [RPC Squid Game](https://github.com/EstebanColautti/RPC-Squid-Game)
 C client/server project using TCP sockets, a custom RPC implementation, serialization, threads, and mutexes.
 
+### [Minimal API](https://github.com/EstebanColautti/minimal-api)
+Task API in ASP.NET Core and PostgreSQL, with a Jenkins pipeline that builds container images and promotes them across Kubernetes environments.
+
 ### [NFL Tournament Services](https://github.com/AngelRamirez31/NFL_Nube)
 Team REST API built with ASP.NET Core and PostgreSQL, with a layered structure, automated tests, and load testing.
 
@@ -26,7 +29,7 @@ Team REST API built with ASP.NET Core and PostgreSQL, with a layered structure, 
 
 ## What I Work With
 
-`C++` · `C` · `C#` · `Python` · `Swift` · `SwiftUI` · `ASP.NET Core` · `Git/GitHub` · `REST APIs` · `Concurrency`
+`C++` · `C` · `C#` · `JavaScript` · `Swift` · `SwiftUI` · `ASP.NET Core` · `PostgreSQL` · `SQLite` · `WebGL` · `Qt/QML` · `Jenkins` · `Kubernetes` · `REST APIs` · `Concurrency` · `Git/GitHub`
 
 ## Contact
 
